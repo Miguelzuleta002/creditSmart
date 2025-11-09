@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Solicitar Crédito - CreditSmart</title>
+  <link rel="stylesheet" href="../estilos.css">
+  <script defer src="main.js"></script>
+</head>
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="container">
+      <h1 class="logo"><span class="logo-icon">💳</span> CreditSmart</h1>
+      <ul class="menu">
+        <li><a href="../../index.html">Inicio</a></li>
+        <li><a href="simular_credito.html">Simular crédito</a></li>
+        <li><a href="solicitud_credito.html" class="active">Solicitar crédito</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO / BANNER (igual que en la página principal) -->
+  <header class="hero">
+    <div class="container">
+      <h2>Solicita tu crédito</h2>
+      <p>Completa el formulario abajo y te contactaremos con la mejor opción.</p>
+    </div>
+  </header>
+
+  <!-- FORMULARIO DE SOLICITUD -->
+  <main class="container">
+    <section class="solicitud">
+      <h2>Formulario de Solicitud de Crédito</h2>
+      <p>Por favor, completa la siguiente información para procesar tu solicitud.</p>
+      <form id="solicitud" class="credit-form">
+
+        <!-- DATOS PERSONALES -->
+        <fieldset>
+          <legend>👤 Datos Personales</legend>
+          <label for="nombre">Nombre completo:</label>
+          <input type="text" id="nombre" name="nombre" required />
+
+          <label for="cedula">Cédula:</label>
+          <input type="number" id="cedula" name="cedula" required />
+
+          <label for="email">Correo electrónico:</label>
+          <input type="email" id="correo" name="correo" required />
+
+          <label for="telefono">Teléfono:</label>
+          <input type="tel" id="telefono" name="telefono" required />
+        </fieldset>
+
+        <!-- DATOS DEL CRÉDITO -->
+        <fieldset>
+          <legend>💰 Datos del Crédito</legend>
+          <label for="tipo">Tipo de crédito:</label>
+          <select id="tipo" name="tipo" required>
+            <option value="">Seleccione una opción</option>
+            <option value="libre">Crédito Libre Inversión</option>
+            <option value="vehiculo">Crédito Vehículo</option>
+            <option value="vivienda">Crédito Vivienda</option>
+            <option value="educativo">Crédito Educativo</option>
+            <option value="empresarial">Crédito Empresarial</option>
+            <option value="personal">Crédito Personal</option>
+          </select>
+
+          <label for="monto">Monto solicitado:</label>
+          <input type="number" id="monto_solicitado" name="monto" required />
+
+          <label for="plazo">Plazo en meses:</label>
+          <select id="plazo" name="plazo" required>
+            <option value="12">12</option>
+            <option value="24">24</option>
+            <option value="36">36</option>
+            <option value="48">48</option>
+            <option value="60">60</option>
+          </select>
+
+          <label for="destino">Destino del crédito:</label>
+          <textarea id="destino" name="destino" rows="3" required></textarea>
+        </fieldset>
+
+        <!-- DATOS LABORALES -->
+        <fieldset>
+          <legend>🏢 Datos Laborales</legend>
+          <label for="empresa">Empresa donde trabaja:</label>
+          <input type="text" id="empresa" name="empresa" required />
+
+          <label for="cargo">Cargo:</label>
+          <input type="text" id="cargo" name="cargo" required />
+
+          <label for="ingresos">Ingresos mensuales:</label>
+          <input type="number" id="ingresos" name="ingresos" required />
+        </fieldset>
+
+        <!-- BOTONES -->
+        <div class="form-buttons">
+          <button type="submit" class="btn-primary">Enviar Solicitud</button>
+          <button type="reset" class="btn-secondary">Limpiar Formulario</button>
+        </div>
+
+      </form>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-logo">
+        <h2><span class="logo-icon">💳</span> CreditSmart</h2>
+        <p>Tu aliado confiable para encontrar el crédito ideal.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Enlaces útiles</h4>
+        <ul>
+          
+          <li><a href="#">Política de privacidad</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Contáctanos</h4>
+        <p>📍 medellin, Colombia</p>
+        <p>📞 +57 300 555 9876</p>
+        <p>📧 contacto@creditsmart.com</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 CreditSmart. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
+
